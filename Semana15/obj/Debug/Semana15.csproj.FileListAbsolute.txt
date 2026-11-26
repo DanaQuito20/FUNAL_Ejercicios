@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\bin\Debug\Semana15.exe.config
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\bin\Debug\Semana15.exe
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\bin\Debug\Semana15.pdb
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\obj\Debug\Semana15.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\obj\Debug\Semana15.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\obj\Debug\Semana15.exe
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\obj\Debug\Semana15.pdb
+C:\Users\UPN\Desktop\s15\FUNAL_Ejercicios\Semana15\obj\Debug\Semana15.exe.config
